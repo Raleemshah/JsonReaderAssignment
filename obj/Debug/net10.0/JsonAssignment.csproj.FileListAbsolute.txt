@@ -15,3 +15,4 @@
 /Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.pdb
 /Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.genruntimeconfig.cache
 /Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/ref/JsonAssignment.dll
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.sourcelink.json
