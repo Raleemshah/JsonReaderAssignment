@@ -3,36 +3,53 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 
+// Base User class
 public class User
 {
-    // User information from the JSON file
     public string Name { get; set; }
     public int Age { get; set; }
-    public string City { get; set; }
+}
+
+// Admin class inherits from User
+public class Admin : User
+{
+    public string AdminLevel { get; set; }
+}
+
+// RegularUser class inherits from User
+public class RegularUser : User
+{
+    public string MembershipType { get; set; }
 }
 
 class Program
 {
     static void Main(string[] args)
     {
-        // Path to the JSON file
-        string filePath = "user.json";
-
-        // Read all data from the JSON file
-        string jsonResponse = File.ReadAllText(filePath);
-
-        // Convert JSON data into a list of User objects
-        List<User> users = JsonConvert.DeserializeObject<List<User>>(jsonResponse);
-
-        Console.WriteLine("ALL USERS");
-
-        // Loop through all users and print their information
-        foreach (User user in users)
+        // Create an Admin object
+        Admin admin = new Admin
         {
-            Console.WriteLine("----------------");
-            Console.WriteLine($"Name: {user.Name}");
-            Console.WriteLine($"Age: {user.Age}");
-            Console.WriteLine($"City: {user.City}");
-        }
+            Name = "Aleem",
+            Age = 22,
+            AdminLevel = "Super Admin"
+        };
+
+        // Create a RegularUser object
+        RegularUser user = new RegularUser
+        {
+            Name = "John",
+            Age = 30,
+            MembershipType = "Premium"
+        };
+
+        // Display admin information
+        Console.WriteLine("ADMIN");
+        Console.WriteLine($"{admin.Name} - {admin.AdminLevel}");
+
+        Console.WriteLine();
+
+        // Display regular user information
+        Console.WriteLine("REGULAR USER");
+        Console.WriteLine($"{user.Name} - {user.MembershipType}");
     }
 }

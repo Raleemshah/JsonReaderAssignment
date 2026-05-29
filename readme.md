@@ -68,3 +68,32 @@ City: Paris
 ### Notes
 
 This version demonstrates working with JSON arrays and looping through collections in C#.
+## Version 3 - Inheritance
+
+### Objective
+
+Use inheritance to create specialized user types from a base User class.
+
+### What was implemented
+
+* Created a base User class.
+* Created an Admin class that inherits from User.
+* Created a RegularUser class that inherits from User.
+* Created objects of both derived classes.
+* Displayed their information in the console.
+
+### Files Modified
+
+* Program.cs
+
+### Example Output
+
+ADMIN
+Aleem - Super Admin
+
+REGULAR USER
+John - Premium
+
+### Notes
+
+This version demonstrates inheritance in C#. The Admin and RegularUser classes inherit common properties from the User class while adding their own specialized properties.

@@ -1,0 +1,14 @@
+[
+  {
+    "Type": "Admin",
+    "Name": "Aleem",
+    "Age": 22,
+    "AdminLevel": "Super Admin"
+  },
+  {
+    "Type": "RegularUser",
+    "Name": "John",
+    "Age": 30,
+    "MembershipType": "Premium"
+  }
+]
