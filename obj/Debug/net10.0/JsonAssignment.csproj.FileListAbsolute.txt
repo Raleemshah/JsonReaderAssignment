@@ -1,0 +1,17 @@
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/JsonAssignment
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/JsonAssignment.deps.json
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/JsonAssignment.runtimeconfig.json
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/JsonAssignment.dll
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/JsonAssignment.pdb
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.csproj.AssemblyReference.cache
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.AssemblyInfoInputs.cache
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.AssemblyInfo.cs
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.csproj.CoreCompileInputs.cache
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssi.FDB6F747.Up2Date
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.dll
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/refint/JsonAssignment.dll
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.pdb
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/JsonAssignment.genruntimeconfig.cache
+/Users/aleemshah/Developer/Learning/C++/university/c#/JsonAssignment/obj/Debug/net10.0/ref/JsonAssignment.dll
