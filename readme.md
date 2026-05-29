@@ -97,3 +97,51 @@ John - Premium
 ### Notes
 
 This version demonstrates inheritance in C#. The Admin and RegularUser classes inherit common properties from the User class while adding their own specialized properties.
+## Version 4 - User Types JSON Deserialization
+
+### Objective
+
+Create a JSON file containing different user types and deserialize the data into inherited C# objects.
+
+### What Was Implemented
+
+* Created user_types.json.
+* Added Admin and RegularUser data to the JSON file.
+* Read data from the JSON file.
+* Used inheritance with the User base class.
+* Deserialized JSON data into Admin and RegularUser objects.
+* Displayed the information in the console.
+
+### Files Created
+
+* user_types.json
+
+### Files Modified
+
+* Program.cs
+
+### Example Output
+
+---
+
+Type: Admin
+
+Name: Aleem
+
+Age: 22
+
+Admin Level: Super Admin
+
+---
+
+Type: RegularUser
+
+Name: John
+
+Age: 30
+
+Membership: Premium
+
+### Notes
+
+This version demonstrates inheritance and JSON deserialization. The Admin and RegularUser classes inherit from the User class and their data is loaded from a JSON file and displayed in the console.

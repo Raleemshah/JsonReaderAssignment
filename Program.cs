@@ -1,6 +1,6 @@
 ﻿using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 using System;
-using System.Collections.Generic;
 using System.IO;
 
 // Base User class
@@ -26,30 +26,36 @@ class Program
 {
     static void Main(string[] args)
     {
-        // Create an Admin object
-        Admin admin = new Admin
+        // Read JSON data from file
+        string json = File.ReadAllText("user_types.json");
+
+        // Convert JSON data into a JSON array
+        JArray users = JArray.Parse(json);
+
+        // Loop through all users
+        foreach (var user in users)
         {
-            Name = "Aleem",
-            Age = 22,
-            AdminLevel = "Super Admin"
-        };
+            Console.WriteLine("----------------");
 
-        // Create a RegularUser object
-        RegularUser user = new RegularUser
-        {
-            Name = "John",
-            Age = 30,
-            MembershipType = "Premium"
-        };
+            // Check the user type and create the correct object
+            if (user["Type"].ToString() == "Admin")
+            {
+                Admin admin = user.ToObject<Admin>();
 
-        // Display admin information
-        Console.WriteLine("ADMIN");
-        Console.WriteLine($"{admin.Name} - {admin.AdminLevel}");
+                Console.WriteLine("Type: Admin");
+                Console.WriteLine($"Name: {admin.Name}");
+                Console.WriteLine($"Age: {admin.Age}");
+                Console.WriteLine($"Admin Level: {admin.AdminLevel}");
+            }
+            else if (user["Type"].ToString() == "RegularUser")
+            {
+                RegularUser regularUser = user.ToObject<RegularUser>();
 
-        Console.WriteLine();
-
-        // Display regular user information
-        Console.WriteLine("REGULAR USER");
-        Console.WriteLine($"{user.Name} - {user.MembershipType}");
+                Console.WriteLine("Type: RegularUser");
+                Console.WriteLine($"Name: {regularUser.Name}");
+                Console.WriteLine($"Age: {regularUser.Age}");
+                Console.WriteLine($"Membership: {regularUser.MembershipType}");
+            }
+        }
     }
 }

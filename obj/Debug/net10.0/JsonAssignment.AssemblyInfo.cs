@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JsonAssignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e08a704e12143513db17146ebfe0d57fad0a37c4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b02b80f01e9b6ce92a092a639f8f4597ed7e4bc3")]
 [assembly: System.Reflection.AssemblyProductAttribute("JsonAssignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JsonAssignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
